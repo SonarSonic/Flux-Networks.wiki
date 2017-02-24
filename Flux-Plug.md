@@ -45,3 +45,9 @@
 * **Hyper Surge:** The same as 'No Transfer' but energy is transferred at **4x the normal rate**. However, transfer limit is not respected. 
 * **God Mode:** The same as 'No Transfer' but energy is transferred at **10x the normal rate**. However, transfer limit is not respected. 
 
+**Transmitter Mode:** Configures how player inventories are charged. 
+
+* **Off:** No inventories will be charged.
+* **On:** Charges all items in every shared users inventory. 
+* **Hotbar Only:** Charges all items in every shared users hotbar. 
+* **Held Item:** Charges every shared uses currently held item.
