@@ -56,4 +56,4 @@
 * **Off:** No inventories will be charged.
 * **On:** Charges all items in every shared users inventory. 
 * **Hotbar Only:** Charges all items in every shared users hotbar. 
-* **Held Item:** Charges every shared uses currently held item.
+* **Held Item Only:** Charges every shared users currently held item.
