@@ -31,11 +31,15 @@
 * A Flux Controller is not required for a network to function but it provides useful additional functions
 * The controller has four main functions detailed below.
 
+***
+
 **Send/Receive Mode:** The send and receive modes are used to order senders and receivers by priority
 
 * **Default:** Sender and Receivers remain **unsorted**
 * **Largest First:** The Sender/Receiver with **highest priority** will be used first
 * **Smallest First:** The Sender/Receiver with **lowest priority** will be used first
+
+***
 
 **Transfer Mode:** The transfer mode is used to decides how energy is transferred from senders to receivers, all transfer modes respect priority sorting but some do not respect transfer limits.
 
@@ -44,6 +48,8 @@
 * **Surge:** Currently not implemented, therefore it is The same as 'No Transfer' at the moment.
 * **Hyper Surge:** The same as 'No Transfer' but energy is transferred at **4x the normal rate**. However, transfer limit is not respected. 
 * **God Mode:** The same as 'No Transfer' but energy is transferred at **10x the normal rate**. However, transfer limit is not respected. 
+
+***
 
 **Transmitter Mode:** Configures how player inventories are charged. 
 
