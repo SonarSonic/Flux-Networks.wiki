@@ -39,9 +39,9 @@
 
 **Transfer Mode:** The transfer mode is used to decides how energy is transferred from senders to receivers, all transfer modes respect priority sorting but some do not respect transfer limits.
 
-* **No Transfer: ** Default transfer, energy is sent respecting transfer limits. However, energy is not evenly distributed.
-* **Even Distribution: ** The controller will attempt to ensure all receivers receive an **equal amount of energy**.
-* **Surge: ** Currently not implemented, therefore it is The same as 'No Transfer' at the moment.
-* **Hyper Surge: ** The same as 'No Transfer' but energy is transferred at **4x the normal rate**. However, transfer limit is not respected. 
-* **God Mode: ** The same as 'No Transfer' but energy is transferred at **10x the normal rate**. However, transfer limit is not respected. 
+* **No Transfer:** Default transfer, energy is sent respecting transfer limits. However, energy is not evenly distributed.
+* **Even Distribution:** The controller will attempt to ensure all receivers receive an **equal amount of energy**.
+* **Surge:** Currently not implemented, therefore it is The same as 'No Transfer' at the moment.
+* **Hyper Surge:** The same as 'No Transfer' but energy is transferred at **4x the normal rate**. However, transfer limit is not respected. 
+* **God Mode:** The same as 'No Transfer' but energy is transferred at **10x the normal rate**. However, transfer limit is not respected. 
 
