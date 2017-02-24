@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/FnYKuhU.png)
 
-**Description:** 
+**Flux Plug:** 
 
 * The Flux Plug is used to **ADD** energy to a Flux Network. 
 * It can extract energy from every sides. 
