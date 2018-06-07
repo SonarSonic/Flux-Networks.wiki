@@ -3,7 +3,7 @@ Flux Networks By Ollie Lansdell
 
 **Description:** Flux Networks gives you the ability to build Wireless Energy Networks. It allows you to customise these networks and manage the flow of energy across your world. Removing the need to have cables going everywhere, hence decreasing lag and saving you time. Energy can also be transferred across dimensions making energy management simple. 
 
-####Features
+#### Features
 - Support for RF and Tesla
 - Wirelessly charge items in your inventory
 - Name and Colour your networks
@@ -13,7 +13,7 @@ Flux Networks By Ollie Lansdell
 - Three tiers of Energy Buffers; Basic , Herculean and Gargantuan.
 - Name each connection for easier identification.
 
-####Upcoming Features
+#### Upcoming Features
 - Support for MCMultiPart
 - New Cables
 - Tab to configure players allowed onto your network **
