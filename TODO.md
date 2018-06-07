@@ -10,3 +10,8 @@
 * [ ] Surge / Emergency Mode!
 * [ ] Configurable Power Loss
 * [ ] Sub Network Charger.
+* [ ] New Menu For More Advanced Configuration of which energy types are stored.
+* [ ] Make Flux Storages only store one type of energy at a time?
+* [ ] Support for MCMultiPart
+* [ ] New Cables
+* [ ] Admin management, delete inactive networks and switch ownership etc.
