@@ -4,7 +4,7 @@
 * [x] Flux Blocks dropping network details, displaying Custom Name as actual name.
 * [ ] Redstone Signal Awareness for all connections
 * [ ] Handheld Network Controller ( Monitor, Edit Network Connections )
-* [ ] Display Colours of Connections when rendering.
+* [x] Display Colours of Connections when rendering.
 * [ ] Connection Tab Folders.
 * [ ] Graphs to monitor energy
 * [ ] Surge / Emergency Mode!
