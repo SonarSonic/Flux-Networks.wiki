@@ -1,5 +1,5 @@
 * [ ] Better Wiki
-* [ ] Fix parts of Controller Appearing See through
+* [x] Fix parts of Controller Appearing See through
 * [ ] Optimise Connections Menu Packets
 * [ ] Automatic Chunk Loading
 * [ ] Batch Connection Editing
