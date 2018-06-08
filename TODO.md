@@ -1,4 +1,5 @@
 * [ ] Better Wiki
+* [ ] Fix parts of Controller Appearing See through
 * [ ] Automatic Chunk Loading
 * [ ] Batch Connection Editing
 * [x] Flux Blocks dropping network details, displaying Custom Name as actual name.
