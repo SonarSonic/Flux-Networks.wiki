@@ -5,7 +5,7 @@
 * [ ] Batch Connection Editing
 * [x] Make connection rendering more reliable.
 * [x] Flux Blocks dropping network details, displaying Custom Name as actual name.
-* [ ] Redstone Signal Awareness for all connections
+* [x] Redstone Signal Awareness for all connections
 * [ ] Handheld Network Controller ( Monitor, Edit Network Connections )
 * [x] Display Colours of Connections when rendering.
 * [ ] Connection Tab Folders.
