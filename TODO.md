@@ -3,7 +3,7 @@
 * [ ] Optimise Connections Menu Packets
 * [ ] Automatic Chunk Loading
 * [ ] Batch Connection Editing
-* [ ] Make connection rendering more reliable.
+* [x] Make connection rendering more reliable.
 * [x] Flux Blocks dropping network details, displaying Custom Name as actual name.
 * [ ] Redstone Signal Awareness for all connections
 * [ ] Handheld Network Controller ( Monitor, Edit Network Connections )
