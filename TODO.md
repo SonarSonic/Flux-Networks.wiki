@@ -1,3 +1,4 @@
+* [ ] Rename Controller? Allow Multiple Controllers?
 * [ ] Better Wiki
 * [x] Fix parts of Controller Appearing See through
 * [ ] Optimise Connections Menu Packets
