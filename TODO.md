@@ -11,7 +11,7 @@
 * [x] Display Colours of Connections when rendering.
 * [ ] Connection Tab Folders.
 * [ ] Graphs to monitor energy
-* [ ] Surge / Emergency Mode!
+* [x] Surge / Emergency Mode!
 * [ ] Configurable Power Loss
 * [ ] Sub Network Charger.
 * [ ] New Menu For More Advanced Configuration of which energy types are stored.
