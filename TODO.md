@@ -1,3 +1,5 @@
+* [ ] Wireless Edit Connections
+* [ ] Batch Edit Connections
 * [ ] Rename Controller? Allow Multiple Controllers?
 * [ ] Better Wiki
 * [x] Fix parts of Controller Appearing See through
