@@ -1,14 +1,14 @@
-** Flux Networks Refactoring Todo **
+**Flux Networks Refactoring Todo **
 * [ ] Change MODID back to FluxNetworks ?
 * [ ] Ensure all NBT tags are the same and will load / save across worlds from original Flux Networks.
 * [ ] Decide on New Flux recipe, fully remove old ones?
 
-** Rewriting Todo**
+**Rewriting Todo**
 * [ ] Check the network doesn't already have a controller before adding it
 * [ ] Method for updating the Flux Connection state
 * [ ] Mark Update after Connecting to Network - is this necessary?
 
-**Feature Features Todo**
+**New Features Todo**
 * [ ] Wireless Edit Connections
 * [ ] Batch Edit Connections
 * [ ] Rename Controller? Allow Multiple Controllers?
