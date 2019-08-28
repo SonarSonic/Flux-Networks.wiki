@@ -2,6 +2,7 @@
 * [ ] Change MODID back to FluxNetworks ?
 * [ ] Ensure all NBT tags are the same and will load / save across worlds from original Flux Networks.
 * [ ] Decide on New Flux recipe, fully remove old ones?
+* [ ] Testing etc.
 
 **Rewriting Tasks**
 * [ ] Check the network doesn't already have a controller before adding it
