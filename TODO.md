@@ -33,3 +33,7 @@
 * [ ] New Cables
 * [ ] Admin management, delete inactive networks and switch ownership etc.
 
+**Misc**
+* [ ] Update Official Wiki
+* [ ] Update CurseForge Page - Update Photos
+* [ ] Official Spotlight?
