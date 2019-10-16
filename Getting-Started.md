@@ -23,6 +23,7 @@ Flux is the key ingredient of Flux Networks.
 <img src="https://i.imgur.com/rZPfxth.png" width="300">
 
 **Connecting:** Left-click a network to connect to it. The currently selected network will be brighter and will share the color of the box surrounding the GUI.
+
 **Encrypted Networks:** Networks displayed with a small padlock are encrypted and will require a password to connect to. When left-clicked a pop-up will appear where the password can be entered.
 
 ***
@@ -36,6 +37,18 @@ Flux is the key ingredient of Flux Networks.
 **Activating:** Right-click on an Inventory type to enable wireless charging on it, when you're happy with your selections hit Apply to save them! And ensure the Enable Wireless switch is on!
 
 *_In the latest versions of the mod Main Inventory is disabled, as this causes a lot of overhead, and in most cases isn't necessary_
+
+***
+## Network Connections
+<img src="https://i.imgur.com/jenTSj1.png" width="300">
+
+**Editing Settings:** Left-click any connection to edit it's settings wirelessly, this will open a pop-up with all the same settings as the 'Home' tab. 
+
+**Batch Editing:** Right-click multiple connections and press the small 'Edit Selected' button. This will open another pop-up but this one also has check-boxes which can be used to decide which settings you wish to change on all selected connections. (Some settings may not be available when editing in this way).
+
+**Sorting:** Currently there is only one option 'Smart' this will sort the connections by type (Flux Controller, Flux Point, Flux Plug, Flux Storage) and also by priority.
+
+**Transfer:** Each connections will show transfer data for the last tick. Points will show energy outputted from the network, Plugs will show energy inputted and Storage will show the change in energy stored.
 
 ***
 ## Create New Network
