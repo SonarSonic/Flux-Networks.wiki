@@ -1,3 +1,5 @@
+**[Flux Networks](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Networks)
+
 **[GUI Tabs](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs)**
 * [Home](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home)
 * [Network Selection](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection)
