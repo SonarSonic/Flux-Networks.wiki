@@ -1,6 +1,24 @@
-**Creating a basic Wireless Energy Network**
 
-A very basic network consists of only two blocks. A [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) + [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) and of course blocks to send/receive energy from.
+### Obtaining Flux
+<img src="https://i.imgur.com/YA9esfj.png" width="460">
+
+**Step 1:** Find some **Bedrock**.
+
+**Step 2:** Place some **Obsidian** above it, leaving one block space in between
+
+**Step 3:** Throw some **Redstone Dust** in the gap left by the Bedrock & Obsidian. 
+
+**Step 4:** Left-click the **Obsidian**. The Obsidian will crush the Redstone Dust against the Bedrock and will replace it with Flux!
+
+**There is no limit to the amount of Redstone Dust you can use, each time**
+
+
+***
+
+
+### Creating a Flux Network
+
+A basic network consists of only two blocks. A [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) + [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) and of course blocks to send/receive energy from.
 
 **Step 1:** Place a [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) adjacent to a block which contains energy you want to send wirelessly.
 
