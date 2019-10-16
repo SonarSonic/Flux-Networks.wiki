@@ -19,6 +19,12 @@ Flux is the key ingredient of Flux Networks.
 **Chunk Loading:** When enabled the connection will keep 1 chunk loaded. (This can be disabled in the config)
 
 ***
+## Network Selection
+<img src="https://i.imgur.com/rZPfxth.png" width="300">
+
+Left-click a network to connect to it. Networks displayed will a small padlock are encrypted and will require a password to connect to. The currently selected network will be brighter and will share the color of the box surrounding the GUI.
+
+***
 ## Create New Network
 <img src="https://i.imgur.com/TbkFZi9.png" width="300">
 
