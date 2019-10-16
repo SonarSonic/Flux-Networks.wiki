@@ -1,4 +1,3 @@
-## Flux Connectors
 * All Flux Network Connectors share the same [GUI](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs).
 * Connectors can all have the following: Custom Name, Priority, Transfer Limit & Surge Mode. [See Home Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home).
 * The Flux Plug and Flux Point can also chunk load.
