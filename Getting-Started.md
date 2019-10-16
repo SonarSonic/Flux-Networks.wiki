@@ -22,7 +22,8 @@ Flux is the key ingredient of Flux Networks.
 ## Network Selection
 <img src="https://i.imgur.com/rZPfxth.png" width="300">
 
-Left-click a network to connect to it. Networks displayed will a small padlock are encrypted and will require a password to connect to. The currently selected network will be brighter and will share the color of the box surrounding the GUI.
+**Connecting:** Left-click a network to connect to it. The currently selected network will be brighter and will share the color of the box surrounding the GUI.
+**Encrypted Networks:** Networks displayed with a small padlock are encrypted and will require a password to connect to. When left-clicked a pop-up will appear where the password can be entered.
 
 ***
 ## Wireless Charging
