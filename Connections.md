@@ -77,7 +77,7 @@
 
 ## Flux Core & Flux Block
 <img src="https://i.imgur.com/N7lFu8X.png" width="320">
-<img src="https://i.imgur.com/xJOO39F.png" width="320">
+<img src="https://i.imgur.com/L1Etr9l.jpg" width="320">
 
 * Other key crafting ingredients of the mod!
 * Currently with no additional functions.
