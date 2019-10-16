@@ -79,7 +79,7 @@
 
 **Player List:** All players currently online will be displayed on this list, next to their names you'll see their permission level on your network.
 
-**Permission Levels:**
+#### Permission Levels:
 * **SUPER ADMIN:** They can **ACCESS, EDIT & DELETE** any network
 * **OWNER:** They can **ACCESS, EDIT & DELETE** the network.
 * **ADMIN:** They can **ACCESS & EDIT** the network.
