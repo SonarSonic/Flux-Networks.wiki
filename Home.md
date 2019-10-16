@@ -21,4 +21,4 @@
 * Chunk loading abilities provided by each connection 
 * Super Admin: delete inactive networks, switch ownership etc.
 
-**Downloads:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/flux-networks)
+#### Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/flux-networks)
