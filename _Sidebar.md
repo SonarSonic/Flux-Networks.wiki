@@ -1,4 +1,4 @@
-**[Flux Networks](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Networks)**
+### [Flux Networks](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Networks)
 
 **[GUI Tabs](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs)**
 * [Home](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home)
