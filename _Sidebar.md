@@ -19,6 +19,8 @@
 * [Create New Network](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#create-new-network)
 
 **[Crafting Ingredients](https://github.com/SonarSonic/Flux-Networks/wiki/Crafting-Items)**
-* [Obtaining Flux](https://github.com/SonarSonic/Flux-Networks/wiki/Crafting-Items#obtaining-flux)
+* [Flux](https://github.com/SonarSonic/Flux-Networks/wiki/Crafting-Items#flux)
+* [Flux Core](https://github.com/SonarSonic/Flux-Networks/wiki/Crafting-Items#flux-core--flux-block)
+* [Flux Block](https://github.com/SonarSonic/Flux-Networks/wiki/Crafting-Items#flux-core--flux-block)
 
 #### Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/flux-networks)
