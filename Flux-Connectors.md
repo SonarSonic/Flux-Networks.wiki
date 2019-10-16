@@ -4,6 +4,8 @@
 * Connectors can only be opened by a Network Member, or the original placer of the tile. [See Network Members](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-members)
 * Connectors automatically change to the color of the selected network.
 
+***
+
 ## Flux Plug
 <img src="https://i.imgur.com/PPYxk7p.png" width="600">
 
@@ -11,11 +13,15 @@
 * Used for **Adding Energy** to the network
 * You can add energy from all sides simultaneously.
 
+***
+
 ## Flux Point
 <img src="https://i.imgur.com/QsEDdLW.png" width="600">
 
 * Used for **Remove Energy** from the network
 * You can remove energy from all sides simultaneously.
+
+***
 
 ## Flux Storage
 <img src="https://i.imgur.com/et5P9Ic.png" width="600">
@@ -24,6 +30,8 @@
 * Flux Storage is used to store excess energy. It will only be filled once each Flux Point has received enough energy.
 * This energy can only be accessed by removing energy with a Flux Point.
 * **Network's do require Flux Storage to operate**
+
+***
 
 ## Flux Controller
 <img src="https://i.imgur.com/q875orV.png" width="600">
@@ -34,9 +42,7 @@
 * The controller's 'Output' refers energy outputted from the network via [Wireless Charging](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#wireless-charging).
 * **Network's do not require Flux Controller to operate**
 
-
 ***
-
 
 ## Flux Configurator
 <img src="https://i.imgur.com/97SCSos.png" width="160">
@@ -46,6 +52,8 @@
 * It can also be used to copy / paste settings between connectors.
 
 **Copying Settings:** Shift-Right Click on a connector to copy it's settings and then Right Click on a connector you wish to paste the settings to. If you right click something which isn't a connector you'll bring up the Network GUI and also you'll be able to edit the settings which the Configurator will paste. The configurator can also be renamed here, with the name field.
+
+***
 
 ## Admin Configurator
 <img src="https://i.imgur.com/GIE9vkU.png" width="160">
