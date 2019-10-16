@@ -4,7 +4,7 @@
 
 * The key crafting ingredient of the mod
 * Currently has no additional function.
-* See getting started
+* See [obtaining flux](https://github.com/SonarSonic/Flux-Networks/wiki/Getting-Started#obtaining-flux)
 
 ## Flux Core & Flux Block
 <img src="https://i.imgur.com/N7lFu8X.png" width="160">
