@@ -40,7 +40,7 @@
 
 
 ## Flux Configurator
-<img src="https://i.imgur.com/97SCSos.png" width="320">
+<img src="https://i.imgur.com/97SCSos.png" width="160">
 
 * The Flux Configurator can also be connected to a network.
 * It can be used to access, edit, delete networks on the go. And shares the same GUI as connectors.
@@ -49,7 +49,7 @@
 **Copying Settings:** Shift-Right Click on a connector to copy it's settings and then Right Click on a connector you wish to paste the settings to. If you right click something which isn't a connector you'll bring up the Network GUI and also you'll be able to edit the settings which the Configurator will paste. The configurator can also be renamed here, with the name field.
 
 ## Admin Configurator
-<img src="https://i.imgur.com/GIE9vkU.png" width="320">
+<img src="https://i.imgur.com/GIE9vkU.png" width="160">
 
 * The Admin Configurator shares the same GUI as connectors.
 * It can't be crafted and can only be obtained in creative.
@@ -57,13 +57,13 @@
 * You can also use it to view a more "Detailed Network View" which shows, Average Tick Rate and the number of connectors in the [Network Selection Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection).
 
 ## Flux
-<img src="https://i.imgur.com/SJ9HkQY.png" width="320">
+<img src="https://i.imgur.com/SJ9HkQY.png" width="160">
 
 * The key crafting ingredient of the mod
 * Currently has no additional function.
 
 #### Obtaining Flux
-<img src="https://i.imgur.com/YA9esfj.png" width="640">
+<img src="https://i.imgur.com/YA9esfj.png" width="460">
 
 **Step 1:** Find some **Bedrock**.
 
@@ -76,8 +76,8 @@
 **There is no limit to the amount of Redstone Dust you can use, each time**
 
 ## Flux Core & Flux Block
-<img src="https://i.imgur.com/N7lFu8X.png" width="320">
-<img src="https://i.imgur.com/L1Etr9l.jpg" width="320">
+<img src="https://i.imgur.com/N7lFu8X.png" width="160">
+<img src="https://i.imgur.com/L1Etr9l.jpg" width="160">
 
 * Other key crafting ingredients of the mod!
 * Currently with no additional functions.
