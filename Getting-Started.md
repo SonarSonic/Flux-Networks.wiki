@@ -1,8 +1,28 @@
 ### Getting Flux
 Flux is the key ingredient of Flux Networks.
 
-### Creating New Network
-<img src="https://i.imgur.com/gJZ7VLW.png " width="300">
+## Home
+<img src="https://i.imgur.com/bzzcFtK.png" width="300">
+
+**Name:** The custom name for the connection.
+
+**Priority:** User-configurable connection priority. Higher priorities will always send/receive energy first. Flux Storage will always receive/send energy after all Plugs/Points have been used.
+
+**Transfer Limit:** User-configurable limit for energy transfer per tick. When enabled the connection will only send/receive energy up to this limit. Setting it to 0 will stop any transfer from occurring.
+
+**Buffer:** The buffer is an internal energy storage which stores one ticks worth of energy. This helps with making Flux Networks more server friendly and enables features such as 'priority' to be used. Typically the buffer will be empty as the energy will be used on the same tick it's received. If energy is stored in the buffer this normally means the network has an excess of power, this buffer will decrease when the network requires energy again.
+
+**Surge Mode:** When enabled this will bypass the 'priority' ensure this connection will receive/send energy first. This is useful to active when a certain machine is short of energy, or if it serves a very important function.
+
+**Disable Limit:** When enabled this will bypass the 'transfer limit' and allow this connection to receive/send an unlimited amount of energy during each tick.
+
+**Chunk Loading:** When enabled the connection will keep 1 chunk loaded. (This can be disabled in the config)
+
+***
+## Create New Network
+<img src="https://i.imgur.com/TbkFZi9.png" width="300">
+
+
 
 **Name:** Choose a name for your network.
 
