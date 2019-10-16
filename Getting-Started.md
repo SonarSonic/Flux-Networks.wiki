@@ -25,6 +25,18 @@ Flux is the key ingredient of Flux Networks.
 Left-click a network to connect to it. Networks displayed will a small padlock are encrypted and will require a password to connect to. The currently selected network will be brighter and will share the color of the box surrounding the GUI.
 
 ***
+## Wireless Charging
+<img src="https://i.imgur.com/MgAnfdF.png" width="300">
+
+**Wireless Charging will only function when your network has a Flux Controller!**
+
+**Chargeable Inventories:** Armor Slots, Baubles, Main Inventory*, Hotbar Slots, Left Hand, Right Hand
+
+**Activating:** Right-click on an Inventory type to enable wireless charging on it, when you're happy with your selections hit Apply to save them! And ensure the Enable Wireless switch is on!
+
+*_In the latest versions of the mod Main Inventory is disabled, as this causes a lot of overhead, and in most cases isn't necessary_
+
+***
 ## Create New Network
 <img src="https://i.imgur.com/TbkFZi9.png" width="300">
 
