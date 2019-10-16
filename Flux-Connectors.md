@@ -1,8 +1,8 @@
 * All Flux Network Connectors share the same [GUI](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs).
-* Connectors can all have the following: Custom Name, Priority, Transfer Limit & Surge Mode. [See Home Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home).
+* Connectors can all have the following: Custom Name, Priority, Transfer Limit & Surge Mode.
 * The Flux Plug and Flux Point can also chunk load.
-* Connectors can only be opened by a Network Member, or the original placer of the tile. [See Network Members](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-members)
-* Connectors automatically change to the color of the selected network.
+* Connectors can only be opened by a [Network Member](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-members), or the original placer of the tile.
+* Connectors automatically change to the color of the [selected network](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection).
 
 ***
 
