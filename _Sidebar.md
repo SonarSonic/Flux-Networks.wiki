@@ -9,3 +9,5 @@
 * [Network Members](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-members)
 * [Network Settings](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-settings)
 * [Create New Network](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#create-new-network)
+
+##### Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/flux-networks)
