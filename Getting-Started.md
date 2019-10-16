@@ -2,4 +2,4 @@
 Flux is the key ingredient of Flux Networks.
 
 ### Creating a Flux Network
-![](https://i.imgur.com/gJZ7VLW.png)
+<img src="https://i.imgur.com/gJZ7VLW.png " width="400">
