@@ -1,6 +1,3 @@
-### Getting Flux
-Flux is the key ingredient of Flux Networks.
-
 ## Home
 <img src="https://i.imgur.com/bzzcFtK.png" width="300">
 
@@ -51,10 +48,58 @@ Flux is the key ingredient of Flux Networks.
 **Transfer:** Each connections will show transfer data for the last tick. Points will show energy outputted from the network, Plugs will show energy inputted and Storage will show the change in energy stored.
 
 ***
+## Network Statistics
+<img src="https://i.imgur.com/1JSDPST.png" width="300">
+
+**Connection Stats:**
+* **Plugs:** The number of Flux Plugs connected to the network.
+
+* **Points:** The number of Flux Points connected to the network.
+
+* **Storages:** The number of Flux Storages connected to the network.
+
+* **Controllers:** The number of Flux Controllers connected to the network.
+
+**Energy Stats:**
+* **Input:** The total amount of Energy that was inputted into the network last tick.
+
+* **Output:** The total amount of Energy that was outputted from the network last tick.
+
+* **Buffer:** The combined total of all buffers in each connection connected to the network.
+
+* **Energy:** The combined total of energy stored in all Flux Storages connected to the network.
+
+**Graph:** Shows recent energy transfer activity. Each point on the graph represents an average change over the last five seconds (this will be the higher number of Input / Output).
+
+**Average Tick:** This is a average measurement of the networks usage per tick in micro seconds. It profiles all energy transfers performed by the network.
+
+***
+## Network Members
+<img src="https://i.imgur.com/jpztZt0.png" width="300">
+
+**Player List:** All players currently online will be displayed on this list, next to their names you'll see their permission level on your network.
+
+**Permission Levels:**
+* **SUPER ADMIN:** They can **ACCESS, EDIT & DELETE** any network
+* **OWNER:** They can **ACCESS, EDIT & DELETE** the network.
+* **ADMIN:** They can **ACCESS & EDIT** the network.
+* **USER:** They can **ACCESS** the network.
+* **NONE:** They have **NO PERMISSIONS** on the network.
+
+**Changing Permissions:** If you left-click a player you can choose to 'Set to Admin', 'Cancel Membership', 'Transfer Ownership'. These are all self-explanatory. If you 'Transfer Ownership' this can only be reversed by a Super Admin or by the new owner.
+
+
+***
+## Network Settings
+<img src="https://i.imgur.com/Gfu9ZD5.png" width="300">
+
+**See the similar Create New Network below for more details**
+
+**Network Deletion:** To delete the currently selected network, press shift twice and then left click. This can't be reversed.
+
+***
 ## Create New Network
 <img src="https://i.imgur.com/TbkFZi9.png" width="300">
-
-
 
 **Name:** Choose a name for your network.
 
