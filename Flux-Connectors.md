@@ -6,7 +6,7 @@
 
 ***
 
-## Flux Plug
+### Flux Plug
 <img src="https://i.imgur.com/PPYxk7p.png" width="600">
 
 
@@ -15,7 +15,7 @@
 
 ***
 
-## Flux Point
+### Flux Point
 <img src="https://i.imgur.com/QsEDdLW.png" width="600">
 
 * Used for **Remove Energy** from the network
@@ -23,7 +23,7 @@
 
 ***
 
-## Flux Storage
+### Flux Storage
 <img src="https://i.imgur.com/et5P9Ic.png" width="600">
 
 * Used to **Store Energy** in the network
@@ -33,7 +33,7 @@
 
 ***
 
-## Flux Controller
+### Flux Controller
 <img src="https://i.imgur.com/q875orV.png" width="600">
 
 * Required to activate **Cross-dimensional inventory charging**.
@@ -44,7 +44,7 @@
 
 ***
 
-## Flux Configurator
+### Flux Configurator
 <img src="https://i.imgur.com/97SCSos.png" width="160">
 
 * The Flux Configurator can also be connected to a network.
@@ -55,7 +55,7 @@
 
 ***
 
-## Admin Configurator
+### Admin Configurator
 <img src="https://i.imgur.com/GIE9vkU.png" width="160">
 
 * The Admin Configurator shares the same GUI as connectors.
