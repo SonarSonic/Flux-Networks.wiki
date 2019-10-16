@@ -75,9 +75,10 @@
 
 **There is no limit to the amount of Redstone Dust you can use, each time**
 
-## Flux Core
+## Flux Core & Flux Block
 <img src="https://i.imgur.com/N7lFu8X.png" width="320">
+<img src="https://i.imgur.com/xJOO39F.png" width="320">
 
-* Another key crafting ingredient of the mod!
-* Currently has no additional function.
+* Other key crafting ingredients of the mod!
+* Currently with no additional functions.
 
