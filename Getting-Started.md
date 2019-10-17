@@ -32,6 +32,8 @@ A basic network consists of only two blocks. A [Flux Plug](https://github.com/So
 
 **Done:** Energy should now be being wirelessly transferred, you can view how much is being inputted and outputted either via the [Network Statistics Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-statistics) or in the [Home Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home) of the [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) and [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug).
 
+***
+
 ### Troubleshooting: No Energy Being Transferred? 
 
 1. Are the Flux Plug and Point connected to the same network? You can check in the [Network Connections Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-connections)
