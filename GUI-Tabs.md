@@ -27,11 +27,11 @@
 ## Wireless Charging
 <img src="https://i.imgur.com/MgAnfdF.png" width="300">
 
-**Wireless Charging will only function when your network has a Flux Controller!**
+**Wireless Charging will only function when your network has a [Flux Controller](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-controller)!**
 
 **Chargeable Inventories:** Armor Slots, Baubles, Main Inventory*, Hotbar Slots, Left Hand, Right Hand
 
-**Activating:** Right-click on an Inventory type to enable wireless charging on it, when you're happy with your selections hit Apply to save them! And ensure the Enable Wireless switch is on!
+**Activating:** Left-click on an Inventory type to enable wireless charging on it, when you're happy with your selections hit Apply to save them! And ensure the Enable Wireless switch is on!
 
 *_In the latest versions of the mod Main Inventory is disabled, as this causes a lot of overhead, and in most cases isn't necessary_
 
