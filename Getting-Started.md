@@ -24,7 +24,7 @@ A basic network consists of only two blocks. A [Flux Plug](https://github.com/So
 
 **Step 2:** Right-click the [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) and navigate to the [Create New Network](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#create-new-network) tab and create a network.
 
-**Step 3:** Connect the [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) to the network. After creation you'll be redirected to the [Network Statistics Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection) screen. Here you can select the network you've just created.
+**Step 3:** After creation you'll be redirected to the [Network Statistics Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection) screen. Here you can select the network you've just created by left-clicking.
 
 **Step 4:** Place a [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) adjacent to a block you want to receive energy.
 
