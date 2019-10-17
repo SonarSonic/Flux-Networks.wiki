@@ -34,12 +34,12 @@ A basic network consists of only two blocks. A [Flux Plug](https://github.com/So
 
 ### Troubleshooting: No Energy Being Transferred? 
 
-**1. Are the Flux Plug and Point connected to the same network? You can check in the [Network Connections Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-connections)**
+1. Are the Flux Plug and Point connected to the same network? You can check in the [Network Connections Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-connections)
 
-**2. Are they both chunk loaded? (You can enable this in the [Home Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home))**
+2. Are they both chunk loaded? (You can enable this in the [Home Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home))
 
-**3. Is the block adjacent to the Flux Plug set to Output?**
+3. Is the block adjacent to the Flux Plug set to Output?
 
-**4. Is the block adjacent to the Flux Point set to Input?**
+4. Is the block adjacent to the Flux Point set to Input?
 
-**5. Do the Flux Point & Plug render a connection to the Adjacent block? If a connection isn't rendered and you've checked 3. and 4. then the block is probably incompatible with Flux Networks or on the blacklist. **
+5. Are the Flux Point & Plug connected to the Adjacent block? If a connection isn't rendered and you've checked 3. and 4. then the block is probably incompatible with Flux Networks or on the blacklist.
