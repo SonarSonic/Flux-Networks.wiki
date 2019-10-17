@@ -9,6 +9,7 @@ Here is the default method of converting Redstone Dust into Flux.
 **Step 2:** Place some **Obsidian** above it, leaving one block space in between
 
 **Step 3:** Throw some **Redstone Dust** in the gap left by the Bedrock & Obsidian. 
+
 **Step 4:** Left-click the **Obsidian**. The Obsidian will crush the Redstone Dust against the Bedrock and create Flux!
 
 **There is no limit to the amount of Redstone Dust you can use, each time**
