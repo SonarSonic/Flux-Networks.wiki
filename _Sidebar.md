@@ -2,7 +2,7 @@
 
 **[Getting Started](https://github.com/SonarSonic/Flux-Networks/wiki/Getting-Started)**
 * [Obtaining Flux](https://github.com/SonarSonic/Flux-Networks/wiki/Getting-Started#obtaining-flux)
-* [Creating A Flux Network](https://github.com/SonarSonic/Flux-Networks/wiki/Getting-Started#creating-a-flux-network)
+* [Creating a Flux Network](https://github.com/SonarSonic/Flux-Networks/wiki/Getting-Started#creating-a-flux-network)
 
 **[Flux Connectors](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors)**
 * [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug)
