@@ -22,15 +22,15 @@ A basic network consists of only two blocks. A [Flux Plug](https://github.com/So
 
 **Step 1:** Place a [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) adjacent to a block which contains energy you want to send wirelessly.
 
-**Step 2:** Right-click the [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) and navigate to the [Create New Network](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#create-new-network) tab and create a network.
+**Step 2:** Right-click the [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) and navigate to the [Create New Network Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#create-new-network) and create a network.
 
-**Step 3:** After creation you'll be redirected to the [Network Statistics Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection) screen. Here you can select the network you've just created by left-clicking.
+**Step 3:** After creation you'll be redirected to the [Network Selection Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection) screen. Here you can select the network you've just created by left-clicking.
 
-**Step 4:** Place a [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) adjacent to a block you want to receive energy.
+**Step 4:** Place a [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) adjacent to a block you want to receive energy wirelessly.
 
-**Step 5:** Repeat Step 3 but this time with the Flux Point.
+**Step 5:** Right-click the [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) and navigate to the [Network Selection Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection) and left-click the network you created earlier.
 
-**Done:** Energy should now be being wirelessly transferred, you can view how much is being inputted and outputted either via the [Network Statistics Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-statistics) or in the [Home Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home) of the [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) and [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug).
+**Your Done!!** Energy should now be wirelessly transferred, you can view how much is being inputted and outputted either via the [Network Statistics Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-statistics) or in the [Home Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#home) of the [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) and [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug). If it's not being transfered yet, see [Troubleshooting](https://github.com/SonarSonic/Flux-Networks/wiki/Getting-Started#troubleshooting-no-energy-being-transferred).
 
 ***
 
