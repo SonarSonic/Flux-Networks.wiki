@@ -2,14 +2,13 @@
 ### Obtaining Flux
 <img src="https://i.imgur.com/YA9esfj.png" width="460">
 
-Here is the default method of crafting Flux.
+Here is the default method of converting Redstone Dust into Flux.
 
 **Step 1:** Find some **Bedrock**.
 
 **Step 2:** Place some **Obsidian** above it, leaving one block space in between
 
-**Step 3:** Throw some **Redstone Dust** in the gap left by the Bedrock & Obsidian. (1 x Redstone Dust = 1 x Flux)
-
+**Step 3:** Throw some **Redstone Dust** in the gap left by the Bedrock & Obsidian. 
 **Step 4:** Left-click the **Obsidian**. The Obsidian will crush the Redstone Dust against the Bedrock and create Flux!
 
 **There is no limit to the amount of Redstone Dust you can use, each time**
