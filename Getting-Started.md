@@ -13,6 +13,7 @@ Here is the default method of converting Redstone Dust into Flux.
 
 **There is no limit to the amount of Redstone Dust you can use, each time**
 
+**Old Versions:** Craft Flux by dropping Redstone dust into fire.
 
 ***
 
