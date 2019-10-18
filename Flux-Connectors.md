@@ -29,7 +29,7 @@
 * Used to **Store Energy** in the network
 * Flux Storage is used to store excess energy. It will only be filled once each Flux Point has received enough energy.
 * This energy can only be accessed by removing energy with a Flux Point.
-* **Network's do not require Flux Storage to operate**
+* **Network's do not require a Flux Storage to operate**
 
 ***
 
@@ -39,8 +39,8 @@
 * Required to activate **Cross-dimensional inventory charging**.
 * Inventory charging can be configured in the [Wireless Charging Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#wireless-charging).
 * Only one controller can be connected to a network at one time.
-* The controller's 'Output' refers energy outputted from the network via [Wireless Charging](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#wireless-charging).
-* **Network's do not require Flux Controller to operate**
+* The controller's 'Output' refers to energy outputted from the network via [Wireless Charging](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#wireless-charging).
+* **Network's do not require a Flux Controller to operate**
 
 ***
 
