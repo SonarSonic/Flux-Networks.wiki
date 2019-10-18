@@ -18,7 +18,7 @@
 ### Flux Point
 <img src="https://i.imgur.com/QsEDdLW.png" width="600">
 
-* Used for **Remove Energy** from the network
+* Used to **Remove Energy** from the network
 * You can remove energy from all sides simultaneously.
 
 ***
@@ -29,7 +29,7 @@
 * Used to **Store Energy** in the network
 * Flux Storage is used to store excess energy. It will only be filled once each Flux Point has received enough energy.
 * This energy can only be accessed by removing energy with a Flux Point.
-* **Network's do require Flux Storage to operate**
+* **Network's do not require Flux Storage to operate**
 
 ***
 
