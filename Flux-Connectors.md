@@ -60,5 +60,5 @@
 
 * The Admin Configurator shares the same GUI as connectors.
 * It can't be crafted and can only be obtained in creative.
-* It has the ability to grant 'Super Admin' privileges. [See Permission Levels](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs/_edit#permission-levels)
+* It has the ability to grant 'Super Admin' privileges. [See Permission Levels](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#permission-levels)
 * You can also use it to view a more "Detailed Network View" which shows, Average Tick Rate and the number of connectors in the [Network Selection Tab](https://github.com/SonarSonic/Flux-Networks/wiki/GUI-Tabs#network-selection).
