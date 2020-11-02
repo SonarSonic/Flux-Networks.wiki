@@ -21,7 +21,7 @@ Here is the default method of converting Redstone Dust into Flux.
 
 ### Creating a Flux Network
 
-A basic network consists of only two blocks. A [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) + [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) and of course blocks to send/receive energy from.
+A basic network consists of only two blocks. A [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) + [Flux Point](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-point) and of course blocks to send/receive energy from.
 
 **Step 1:** Place a [Flux Plug](https://github.com/SonarSonic/Flux-Networks/wiki/Flux-Connectors#flux-plug) adjacent to a block which contains energy you want to send wirelessly.
 
